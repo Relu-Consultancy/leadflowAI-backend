@@ -1,0 +1,12 @@
+.env
+leadflow.json
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.idea/
+.vscode/
+*.swp
+*.bak
